@@ -175,7 +175,7 @@
   outline: 2px solid var(--orange);
   outline-offset: 3px;
 }
-* 05 - Image Upload Zone */
+/* 05 - Image Upload Zone */
 .upload {
   position: relative;
   display: grid;
@@ -194,16 +194,13 @@
   background: #fffdf9;
 }
 
-.upload input {
+.upload input[type="file"] {
   position: absolute;
-  width: 1px;
-   height:1px;
-   padding:0px;
-   margin:-1px;
-   overflow:hidden;
-   clip:rect(0,0,0,0);
-   white-space:nowrap;
-   border:0;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
 }
 
 .upload strong {
@@ -260,6 +257,7 @@
   gap: 0.9rem;
   flex-wrap: wrap;
 }
+@media (max-width: 900px) {
 .report {
     grid-template-columns: 1fr;
   }
